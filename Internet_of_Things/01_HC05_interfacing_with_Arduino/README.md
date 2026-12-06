@@ -11,7 +11,8 @@ For more details about modules or components used and there working you can chec
 
 ### Images:
 ![Basic HC05 Connection to Arduino Nano](Images/IMG_20261205_000636.jpg.jpeg)
-![Basic HC05 Connection to Arduino Nano without power supply](IMG_20261205_000712.jpg.jpeg)
+
+![Basic HC05 Connection to Arduino Nano without power supply](Images/IMG_20261205_000712.jpg.jpeg)
 
 
 ### Components required:
@@ -35,8 +36,8 @@ Full code available in the repository as .ino file kindly check.
 The red LED used to indicate the establishment of connection between the two devices. State pin in HC05 becomes HIGH when connection is formed. Hence message transfer can be observed. 
 
 ### Results:
-![Data view in Smartphone](Screenshot_2026-12-05-21-30-11-10_5b905283389ac51001251bb3d6ad9937.jpg.jpeg)
-![Data view in Serial Monitor](screen.png)
+![Data view in Smartphone](Images/Screenshot_2026-12-05-21-30-11-10_5b905283389ac51001251bb3d6ad9937.jpg.jpeg)
+![Data view in Serial Monitor](Images/screen.png)
 
 ### Conclusion and References:
 The result section shows the communication between smartphone and serial monitor.
